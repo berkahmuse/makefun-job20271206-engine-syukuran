@@ -1,0 +1,10 @@
+# Your Job in 2027: The Sharpest Line
+
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/berkahmuse/makefun-job20271206-engine-syukuran/rank.svg)](https://make.fun/bounties/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/berkahmuse/makefun-job20271206-engine-syukuran/reward.svg)](https://make.fun/bounties/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
+
+Entry for the make.fun bounty [u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287](https://make.fun/bounties/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287).
+
+> By 2027 AI will take my coding job, then spend its days fixing code written by a slightly older AI that also swore it was done.
+
+Run `python3 main.py`; it writes the entry to `/output/entry.txt`.
