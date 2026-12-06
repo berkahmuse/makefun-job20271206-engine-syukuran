@@ -1,3 +1,5 @@
+"""Emit the 2027 job line: AI fixing the older AI's finished code."""
+
 import os
 from pathlib import Path
 
